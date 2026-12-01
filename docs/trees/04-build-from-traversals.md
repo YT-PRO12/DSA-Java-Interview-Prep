@@ -38,4 +38,4 @@ Prefer a local cursor or a helper that receives the cursor explicitly. Also vali
 - Preorder and inorder lengths and value sets must agree when validation is part of the contract.
 - Do not use a static cursor that leaks between calls.
 
-This reconstruction pattern differs from [BST preorder construction](05-bst-global-bounds.md), which uses the BST ordering invariant rather than an inorder index map.
+This reconstruction pattern differs from [BST preorder construction](../../00-DSA-Roadmap/16-Binary-Search-Trees/1008-Construct-Binary-Search-Tree-from-Preorder-Traversal/Solution.java), which uses the BST ordering invariant rather than an inorder index map.
