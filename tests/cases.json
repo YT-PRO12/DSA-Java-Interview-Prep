@@ -554,5 +554,9 @@
   {
     "source": "00-DSA-Roadmap/07-Sliding-Window/1423-Maximum-Points-You-Can-Obtain-from-Cards/Solution.java",
     "test": "tests/cases/sprint-2026-10-28-1423.java"
+  },
+  {
+    "source": "practice/2026-12-02/1031-Maximum-Sum-of-Two-Non-Overlapping-Subarrays/Solution.java",
+    "test": "tests/cases/sprint-2026-12-02-1031.java"
   }
 ]
