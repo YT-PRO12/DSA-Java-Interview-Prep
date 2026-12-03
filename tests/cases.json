@@ -562,5 +562,9 @@
   {
     "source": "practice/2026-12-03/1493-Longest-Subarray-of-1s-After-Deleting-One-Element/Solution.java",
     "test": "tests/cases/sprint-2026-12-03-1493.java"
+  },
+  {
+    "source": "practice/2026-12-03/1052-Grumpy-Bookstore-Owner/Solution.java",
+    "test": "tests/cases/sprint-2026-12-03-1052.java"
   }
 ]
