@@ -610,5 +610,9 @@
   {
     "source": "practice/2026-12-04/0673-Number-of-Longest-Increasing-Subsequence/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0673.java"
+  },
+  {
+    "source": "practice/2026-12-04/0705-Design-HashSet/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0705.java"
   }
 ]
