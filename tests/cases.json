@@ -618,5 +618,9 @@
   {
     "source": "practice/2026-12-04/0714-Best-Time-to-Buy-and-Sell-Stock-with-Transaction-Fee/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0714.java"
+  },
+  {
+    "source": "practice/2026-12-04/0724-Find-Pivot-Index/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0724.java"
   }
 ]
