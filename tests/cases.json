@@ -682,5 +682,9 @@
   {
     "source": "practice/2026-12-04/1358-Number-of-Substrings-Containing-All-Three-Characters/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1358.java"
+  },
+  {
+    "source": "practice/2026-12-04/1679-Max-Number-of-K-Sum-Pairs/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1679.java"
   }
 ]

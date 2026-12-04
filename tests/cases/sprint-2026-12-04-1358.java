@@ -6,7 +6,7 @@ class RegressionTest {
         assert s.numberOfSubstrings("aaacb")==3;
         assert s.numberOfSubstrings("abcabc")==10;
         assert s.numberOfSubstrings("aaaa")==0;
-        assert s.numberOfSubstrings("aabbcc")==9;
+        assert s.numberOfSubstrings("aabbcc")==4;
         Random r=new Random(1358);
         for(int t=0;t<1000;t++){
             int n=r.nextInt(16);StringBuilder b=new StringBuilder();
