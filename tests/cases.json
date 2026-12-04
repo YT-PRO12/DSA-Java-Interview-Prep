@@ -590,5 +590,9 @@
   {
     "source": "practice/2026-12-04/0189-Rotate-Array/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0189.java"
+  },
+  {
+    "source": "practice/2026-12-04/0304-Range-Sum-Query-2D-Immutable/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0304.java"
   }
 ]
