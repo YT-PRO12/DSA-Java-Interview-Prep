@@ -15,3 +15,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Greedy + sorting | [Java](0455-Assign-Cookies/Solution.java) | [Notes](0455-Assign-Cookies/README.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Iterative dynamic programming | [Java](0509-Fibonacci-Number/Solution.java) | [Notes](0509-Fibonacci-Number/README.md) |
 | 649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | Queue simulation | [Java](0649-Dota2-Senate/Solution.java) | [Notes](0649-Dota2-Senate/README.md) |
+| 673 | [Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Dynamic programming + counting | [Java](0673-Number-of-Longest-Increasing-Subsequence/Solution.java) | [Notes](0673-Number-of-Longest-Increasing-Subsequence/README.md) |

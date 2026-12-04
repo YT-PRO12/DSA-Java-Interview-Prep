@@ -606,5 +606,9 @@
   {
     "source": "practice/2026-12-04/0649-Dota2-Senate/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0649.java"
+  },
+  {
+    "source": "practice/2026-12-04/0673-Number-of-Longest-Increasing-Subsequence/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0673.java"
   }
 ]
