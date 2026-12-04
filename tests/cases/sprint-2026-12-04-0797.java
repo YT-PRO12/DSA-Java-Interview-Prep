@@ -10,7 +10,7 @@ class RegressionTest {
             Arrays.asList(0,1,3),Arrays.asList(0,2,3))));
         List<List<Integer>> b=s.allPathsSourceTarget(new int[][]{{1},{2},{3},{}});
         assert b.equals(Arrays.asList(Arrays.asList(0,1,2,3)));
-        assert s.allPathsSourceTarget(new int[][]{{1,2},{},{}}).isEmpty();
+        assert s.allPathsSourceTarget(new int[][]{{1},{},{}}).isEmpty();
         List<List<Integer>> c=s.allPathsSourceTarget(new int[][]{{}});
         assert c.equals(Arrays.asList(Arrays.asList(0)));
     }
