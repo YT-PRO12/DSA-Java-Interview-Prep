@@ -23,3 +23,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Breadth-first search on implicit graph | [Java](0752-Open-the-Lock/Solution.java) | [Notes](0752-Open-the-Lock/README.md) |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | DFS + backtracking | [Java](0797-All-Paths-From-Source-to-Target/Solution.java) | [Notes](0797-All-Paths-From-Source-to-Target/README.md) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Graph traversal | [Java](0841-Keys-and-Rooms/Solution.java) | [Notes](0841-Keys-and-Rooms/README.md) |
+| 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Greedy + ordered frequency map | [Java](0846-Hand-of-Straights/Solution.java) | [Notes](0846-Hand-of-Straights/README.md) |

@@ -638,5 +638,9 @@
   {
     "source": "practice/2026-12-04/0841-Keys-and-Rooms/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0841.java"
+  },
+  {
+    "source": "practice/2026-12-04/0846-Hand-of-Straights/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0846.java"
   }
 ]
