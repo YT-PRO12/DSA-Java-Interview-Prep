@@ -678,5 +678,9 @@
   {
     "source": "practice/2026-12-04/1347-Minimum-Number-of-Steps-to-Make-Two-Strings-Anagram/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1347.java"
+  },
+  {
+    "source": "practice/2026-12-04/1358-Number-of-Substrings-Containing-All-Three-Characters/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1358.java"
   }
 ]
