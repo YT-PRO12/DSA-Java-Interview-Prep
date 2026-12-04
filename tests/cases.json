@@ -586,5 +586,9 @@
   {
     "source": "practice/2026-12-04/0167-Two-Sum-II-Input-Array-Is-Sorted/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0167.java"
+  },
+  {
+    "source": "practice/2026-12-04/0189-Rotate-Array/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0189.java"
   }
 ]

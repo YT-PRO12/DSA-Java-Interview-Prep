@@ -10,3 +10,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Two pointers from the end | [Java](0088-Merge-Sorted-Array/Solution.java) | [Notes](0088-Merge-Sorted-Array/README.md) |
 | 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Greedy accumulation | [Java](0122-Best-Time-to-Buy-and-Sell-Stock-II/Solution.java) | [Notes](0122-Best-Time-to-Buy-and-Sell-Stock-II/README.md) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Opposing two pointers | [Java](0167-Two-Sum-II-Input-Array-Is-Sorted/Solution.java) | [Notes](0167-Two-Sum-II-Input-Array-Is-Sorted/README.md) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | In-place reversal | [Java](0189-Rotate-Array/Solution.java) | [Notes](0189-Rotate-Array/README.md) |
