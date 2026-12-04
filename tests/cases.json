@@ -582,5 +582,9 @@
   {
     "source": "practice/2026-12-04/0122-Best-Time-to-Buy-and-Sell-Stock-II/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0122.java"
+  },
+  {
+    "source": "practice/2026-12-04/0167-Two-Sum-II-Input-Array-Is-Sorted/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0167.java"
   }
 ]
