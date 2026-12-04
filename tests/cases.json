@@ -646,5 +646,9 @@
   {
     "source": "practice/2026-12-04/0945-Minimum-Increment-to-Make-Array-Unique/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0945.java"
+  },
+  {
+    "source": "practice/2026-12-04/0981-Time-Based-Key-Value-Store/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0981.java"
   }
 ]

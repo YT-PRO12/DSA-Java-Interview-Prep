@@ -25,3 +25,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Graph traversal | [Java](0841-Keys-and-Rooms/Solution.java) | [Notes](0841-Keys-and-Rooms/README.md) |
 | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Greedy + ordered frequency map | [Java](0846-Hand-of-Straights/Solution.java) | [Notes](0846-Hand-of-Straights/README.md) |
 | 945 | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | Greedy + sorting | [Java](0945-Minimum-Increment-to-Make-Array-Unique/Solution.java) | [Notes](0945-Minimum-Increment-to-Make-Array-Unique/README.md) |
+| 981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Hash map + ordered timestamp map | [Java](0981-Time-Based-Key-Value-Store/Solution.java) | [Notes](0981-Time-Based-Key-Value-Store/README.md) |
