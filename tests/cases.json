@@ -634,5 +634,9 @@
   {
     "source": "practice/2026-12-04/0797-All-Paths-From-Source-to-Target/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0797.java"
+  },
+  {
+    "source": "practice/2026-12-04/0841-Keys-and-Rooms/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0841.java"
   }
 ]
