@@ -654,5 +654,9 @@
   {
     "source": "practice/2026-12-04/1007-Minimum-Domino-Rotations-For-Equal-Row/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1007.java"
+  },
+  {
+    "source": "practice/2026-12-04/1091-Shortest-Path-in-Binary-Matrix/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1091.java"
   }
 ]
