@@ -574,5 +574,9 @@
   {
     "source": "practice/2026-12-04/0016-3Sum-Closest/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0016.java"
+  },
+  {
+    "source": "practice/2026-12-04/0088-Merge-Sorted-Array/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0088.java"
   }
 ]
