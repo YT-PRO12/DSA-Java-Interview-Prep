@@ -662,5 +662,9 @@
   {
     "source": "practice/2026-12-04/1122-Relative-Sort-Array/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1122.java"
+  },
+  {
+    "source": "practice/2026-12-04/1207-Unique-Number-of-Occurrences/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1207.java"
   }
 ]
