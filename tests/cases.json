@@ -670,5 +670,9 @@
   {
     "source": "practice/2026-12-04/1268-Search-Suggestions-System/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1268.java"
+  },
+  {
+    "source": "practice/2026-12-04/1293-Shortest-Path-in-a-Grid-with-Obstacles-Elimination/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1293.java"
   }
 ]
