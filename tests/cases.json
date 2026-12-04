@@ -598,5 +598,9 @@
   {
     "source": "practice/2026-12-04/0455-Assign-Cookies/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0455.java"
+  },
+  {
+    "source": "practice/2026-12-04/0509-Fibonacci-Number/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0509.java"
   }
 ]
