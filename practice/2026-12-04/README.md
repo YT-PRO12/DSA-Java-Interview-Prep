@@ -21,3 +21,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Prefix sum | [Java](0724-Find-Pivot-Index/Solution.java) | [Notes](0724-Find-Pivot-Index/README.md) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 1D dynamic programming | [Java](0746-Min-Cost-Climbing-Stairs/Solution.java) | [Notes](0746-Min-Cost-Climbing-Stairs/README.md) |
 | 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Breadth-first search on implicit graph | [Java](0752-Open-the-Lock/Solution.java) | [Notes](0752-Open-the-Lock/README.md) |
+| 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | DFS + backtracking | [Java](0797-All-Paths-From-Source-to-Target/Solution.java) | [Notes](0797-All-Paths-From-Source-to-Target/README.md) |

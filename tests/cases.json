@@ -630,5 +630,9 @@
   {
     "source": "practice/2026-12-04/0752-Open-the-Lock/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0752.java"
+  },
+  {
+    "source": "practice/2026-12-04/0797-All-Paths-From-Source-to-Target/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0797.java"
   }
 ]
