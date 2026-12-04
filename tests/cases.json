@@ -658,5 +658,9 @@
   {
     "source": "practice/2026-12-04/1091-Shortest-Path-in-Binary-Matrix/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1091.java"
+  },
+  {
+    "source": "practice/2026-12-04/1122-Relative-Sort-Array/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1122.java"
   }
 ]
