@@ -14,3 +14,4 @@ Daily Java additions. Each entry links to a standalone implementation and notes;
 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 2D prefix sums | [Java](0304-Range-Sum-Query-2D-Immutable/Solution.java) | [Notes](0304-Range-Sum-Query-2D-Immutable/README.md) |
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Greedy + sorting | [Java](0455-Assign-Cookies/Solution.java) | [Notes](0455-Assign-Cookies/README.md) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Iterative dynamic programming | [Java](0509-Fibonacci-Number/Solution.java) | [Notes](0509-Fibonacci-Number/README.md) |
+| 649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | Queue simulation | [Java](0649-Dota2-Senate/Solution.java) | [Notes](0649-Dota2-Senate/README.md) |
