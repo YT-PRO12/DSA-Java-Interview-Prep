@@ -626,5 +626,9 @@
   {
     "source": "practice/2026-12-04/0746-Min-Cost-Climbing-Stairs/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0746.java"
+  },
+  {
+    "source": "practice/2026-12-04/0752-Open-the-Lock/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0752.java"
   }
 ]
