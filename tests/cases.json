@@ -642,5 +642,9 @@
   {
     "source": "practice/2026-12-04/0846-Hand-of-Straights/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-0846.java"
+  },
+  {
+    "source": "practice/2026-12-04/0945-Minimum-Increment-to-Make-Array-Unique/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-0945.java"
   }
 ]
