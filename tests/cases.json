@@ -666,5 +666,9 @@
   {
     "source": "practice/2026-12-04/1207-Unique-Number-of-Occurrences/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1207.java"
+  },
+  {
+    "source": "practice/2026-12-04/1268-Search-Suggestions-System/Solution.java",
+    "test": "tests/cases/sprint-2026-12-04-1268.java"
   }
 ]
