@@ -15,7 +15,7 @@ Requires Python 3.10+ and JDK 17+. Set `JAVA_HOME` or put `javac` and `java` on 
 
 Run the newly prepared examples only with `python scripts/verify_java.py --new-only`. Use `--jobs 2` to reduce simultaneous compiler processes.
 
-The 28 regression suites cover arithmetic boundaries, bit positions, sorting versus `Arrays.sort`, prefix-range sums, pointer partitions, recursion outputs, combinatorial invariants, a known Sudoku solution, exhaustive small interval/boat oracles, heap order, top K, merge order, and an independent scheduler bound.
+Regression coverage spans arithmetic boundaries, bit positions, sorting, prefix sums, pointer partitions, recursion, combinatorial invariants, interval and scheduling oracles, heap order, and graph/DP patterns. The current suite inventory is maintained in [cases.json](cases.json).
 
 These tests do not submit to LeetCode or establish online acceptance. Existing algorithms are preserved; their compilation and demo checks are not exhaustive regression coverage. Stateful preserved tree examples should be instantiated afresh for each independent invocation.
 
@@ -58,3 +58,17 @@ The regression registry includes focused suites for:
 - 3Sum and Longest Substring Without Repeating Characters: duplicate elimination, no-solution cases, repeated characters, and empty strings.
 
 Run `python scripts/validate_repository.py` and `python scripts/verify_java.py` before opening a PR. Counts in `tests/cases.json` represent registered local regression suites, not accepted LeetCode submissions.
+
+## December 5, 2026 practice coverage
+
+The latest date-stamped batch adds seven standalone Java solutions and registered regression harnesses:
+
+- Merge Intervals: nested, touching, disjoint, negative, singleton, and empty inputs.
+- Word Break: valid and invalid segmentations, overlapping dictionary words, and empty input.
+- Number of Islands: connected components, diagonal separation, all-water, and empty grids.
+- Course Schedule: valid dependency chains, cycles, self-dependencies, and repeated edges.
+- Longest Increasing Subsequence: increasing, decreasing, duplicate, and empty arrays.
+- Coin Change: reachable and unreachable amounts, zero amount, and empty coin sets.
+- Longest Common Subsequence: matching, disjoint, repeated-character, and empty-string inputs.
+
+Open the [December 5 practice index](../practice/2026-12-05/README.md) for the algorithm invariants and complexity analysis. Use `python scripts/verify_java.py --new-only` to run the registered practice cases.
