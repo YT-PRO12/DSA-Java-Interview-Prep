@@ -686,5 +686,33 @@
   {
     "source": "practice/2026-12-04/1679-Max-Number-of-K-Sum-Pairs/Solution.java",
     "test": "tests/cases/sprint-2026-12-04-1679.java"
+  },
+  {
+    "source": "practice/2026-12-05/0056-Merge-Intervals/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0056.java"
+  },
+  {
+    "source": "practice/2026-12-05/0139-Word-Break/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0139.java"
+  },
+  {
+    "source": "practice/2026-12-05/0200-Number-of-Islands/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0200.java"
+  },
+  {
+    "source": "practice/2026-12-05/0207-Course-Schedule/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0207.java"
+  },
+  {
+    "source": "practice/2026-12-05/0300-Longest-Increasing-Subsequence/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0300.java"
+  },
+  {
+    "source": "practice/2026-12-05/0322-Coin-Change/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-0322.java"
+  },
+  {
+    "source": "practice/2026-12-05/1143-Longest-Common-Subsequence/Solution.java",
+    "test": "tests/cases/sprint-2026-12-05-1143.java"
   }
 ]
