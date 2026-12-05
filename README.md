@@ -11,6 +11,7 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 - [Ordered roadmap](#ordered-roadmap)
 - [How to study](#how-to-study)
 - [Navigate the repository](#navigate-the-repository)
+- [Daily practice](#daily-practice)
 - [Run Java examples](#run-java-examples)
 - [Progress and verification](#progress-and-verification)
 - [Standards and contributions](#standards-and-contributions)
@@ -58,6 +59,12 @@ For each exercise: state the contract → derive an invariant → implement → 
 - `Solution.java` follows the platform-style signature. Original descriptive Java files are standalone teaching versions; adapt their class, method, and node names when needed.
 - Existing alternate implementations live beside the canonical solution or under its `examples/` directory. They are cross-linked rather than counted twice.
 - Original problem notes and `Output.txt` examples are retained. Some historic output files use UTF-16; editors should detect their encoding.
+
+## Daily Practice
+
+Date-stamped additions are organized under [practice/](practice/). Start with the [5 December 2026 practice index](practice/2026-12-05/README.md) for seven new array, string-DP, graph, and dynamic-programming exercises, or revisit the [4 December 2026 index](practice/2026-12-04/README.md). Each entry links its Java implementation and registered regression harness; the complete local test list lives in [tests/cases.json](tests/cases.json).
+
+Run only registered practice cases with `python scripts/verify_java.py --new-only`, or run the full repository checks with `python scripts/validate_repository.py` and `python scripts/verify_java.py`.
 
 ## Run Java Examples
 
