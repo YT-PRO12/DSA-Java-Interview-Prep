@@ -48,3 +48,17 @@ Use meaningful conventional commits, for example:
 Keep bulk relocations together. Separate substantive features, documentation, and validation where useful. Preserve published history and its real timestamps; never backdate or manufacture commits for the contribution chart.
 
 A PR should explain the problem, resulting behavior, preserved content, new examples, commands actually run, and remaining limitations. Merge after available checks pass. Do not force-push or rewrite `main`.
+
+## Correctness review standard
+
+Before submitting an algorithm change, write down the key invariant or reasoning that makes the approach correct. For recursive solutions, explain the base case and progress toward it. For pointer and sliding-window solutions, state when elements enter and leave the maintained range. For binary search, identify the monotonic predicate and the meaning of each bound.
+
+Review these cases where they apply:
+
+- empty input, one element, duplicates, and already ordered/reversed input
+- minimum and maximum constraints, integer overflow, and division semantics
+- repeated method calls and accidental retained static or instance state
+- mutation of caller-owned arrays, lists, or tree nodes
+- auxiliary memory and recursion-stack complexity, not only time complexity
+
+Prefer deterministic, assertion-based regression tests. Use a brute-force oracle for small inputs when it helps validate an optimized implementation. Update the topic index and generated navigation through the repository scripts instead of editing derived indexes by hand.
