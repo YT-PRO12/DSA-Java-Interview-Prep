@@ -718,5 +718,9 @@
   {
     "source": "practice/2026-12-10/0199-BinaryTreeRightSideView.java",
     "test": "tests/cases/sprint-2026-12-10-0199.java"
+  },
+  {
+    "source": "practice/2026-12-10/0236-LowestCommonAncestorBinaryTree.java",
+    "test": "tests/cases/sprint-2026-12-10-0236.java"
   }
 ]
