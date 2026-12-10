@@ -730,5 +730,9 @@
   {
     "source": "practice/2026-12-10/0572-SubtreeOfAnotherTree.java",
     "test": "tests/cases/sprint-2026-12-10-0572.java"
+  },
+  {
+    "source": "practice/2026-12-10/0617-MergeTwoBinaryTrees.java",
+    "test": "tests/cases/sprint-2026-12-10-0617.java"
   }
 ]
