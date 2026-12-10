@@ -714,5 +714,9 @@
   {
     "source": "practice/2026-12-05/1143-Longest-Common-Subsequence/Solution.java",
     "test": "tests/cases/sprint-2026-12-05-1143.java"
+  },
+  {
+    "source": "practice/2026-12-10/0199-BinaryTreeRightSideView.java",
+    "test": "tests/cases/sprint-2026-12-10-0199.java"
   }
 ]
