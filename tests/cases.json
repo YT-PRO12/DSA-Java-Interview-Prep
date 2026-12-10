@@ -738,5 +738,9 @@
   {
     "source": "practice/2026-12-10/0863-AllNodesDistanceKBinaryTree.java",
     "test": "tests/cases/sprint-2026-12-10-0863.java"
+  },
+  {
+    "source": "practice/2026-12-10/1448-CountGoodNodesBinaryTree.java",
+    "test": "tests/cases/sprint-2026-12-10-1448.java"
   }
 ]
