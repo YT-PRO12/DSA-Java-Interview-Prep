@@ -734,5 +734,9 @@
   {
     "source": "practice/2026-12-10/0617-MergeTwoBinaryTrees.java",
     "test": "tests/cases/sprint-2026-12-10-0617.java"
+  },
+  {
+    "source": "practice/2026-12-10/0863-AllNodesDistanceKBinaryTree.java",
+    "test": "tests/cases/sprint-2026-12-10-0863.java"
   }
 ]
