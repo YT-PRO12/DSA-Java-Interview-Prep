@@ -750,5 +750,9 @@
   {
     "source": "00-DSA-Roadmap/01-Arrays/Fundamentals/Largest-Element/LargestElement.java",
     "test": "tests/cases/188-Largest-Element.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/01-Arrays/Fundamentals/Linear-Search/LinearSearch.java",
+    "test": "tests/cases/189-Linear-Search.java"
   }
 ]
