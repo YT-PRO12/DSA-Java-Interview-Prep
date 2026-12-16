@@ -746,5 +746,9 @@
   {
     "source": "00-DSA-Roadmap/01-Arrays/Fundamentals/Check-if-Array-is-Sorted/CheckIfArrayIsSorted.java",
     "test": "tests/cases/99-Check-If-Array-Is-Sorted.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/01-Arrays/Fundamentals/Largest-Element/LargestElement.java",
+    "test": "tests/cases/188-Largest-Element.java"
   }
 ]
