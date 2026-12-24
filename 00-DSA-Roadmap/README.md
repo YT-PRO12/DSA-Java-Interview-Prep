@@ -2,7 +2,7 @@
 
 [Repository guide](../README.md) · [Contribution guide](../CONTRIBUTING.md)
 
-Follow the chapters in order, using each topic’s linked problem index, fundamentals, interview essentials, and learning outcomes. Recursion precedes backtracking and trees; binary trees and BSTs remain separate chapters.
+Follow the chapters in order, using each topic’s linked problem index, fundamentals, interview essentials, and learning outcomes. Recursion precedes backtracking and trees; graph fundamentals follow the BST chapter.
 
 ## Topic Index
 
@@ -24,8 +24,8 @@ Follow the chapters in order, using each topic’s linked problem index, fundame
 | 14 | [Heaps and Priority Queues](14-Heaps-and-Priority-Queues) | 7 | 1 | 8 |
 | 15 | [Binary Trees](15-Binary-Trees) | 10 | 0 | 10 |
 | 16 | [Binary Search Trees](16-Binary-Search-Trees) | 15 | 0 | 15 |
-| 17 | [Graphs](17-Graphs) | 0 | 3 | 3 |
-| | **Total** | **161** | **43** | **211** |
+| 17 | [Graphs](17-Graphs) | 0 | 0 | 3 |
+| | **Total** | **161** | **40** | **211** |
 
 ## Working Method
 
@@ -39,8 +39,8 @@ Follow the chapters in order, using each topic’s linked problem index, fundame
 
 Official problem folders have a four-digit ID and the official title. Fundamentals have descriptive names under `Fundamentals/`. One canonical home per LeetCode ID keeps counts honest; other topics link to it.
 
-The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, and Sudoku provides constrained grid search. The Graphs chapter introduces adjacency-list representation, BFS, DFS, and undirected cycle detection before weighted shortest paths.
+The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal and cycle detection.
 
 Standalone examples may use local node definitions or descriptive method names. Their algorithms can match a problem without being paste-ready submissions. The string-copy, character-return, and singly-linked flattening exercises are explicitly fundamentals because their contracts differ from the previously assigned LeetCode IDs.
 
-This roadmap stops at Binary Search Trees. [Validation details](../docs/VALIDATION.md) distinguish compilation, runnable demos, regression suites, and online acceptance.
+This roadmap introduces graph fundamentals after Binary Search Trees. [Validation details](../docs/VALIDATION.md) distinguish compilation, runnable demos, regression suites, and online acceptance.
