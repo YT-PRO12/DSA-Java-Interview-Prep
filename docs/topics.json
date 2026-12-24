@@ -466,5 +466,36 @@
       109,
       700
     ]
+  },
+  {
+    "directory": "17-Graphs",
+    "title": "Graphs",
+    "overview": "Model relationships as vertices and edges, then traverse connected vertices with adjacency lists, queues, and stacks.",
+    "concepts": [
+      "Vertices, edges, paths, cycles, and connected components",
+      "Directed, undirected, and weighted graph vocabulary",
+      "Adjacency matrix, adjacency list, and edge list",
+      "Breadth-first search and depth-first search",
+      "Visited state, parent tracking, and disconnected graphs"
+    ],
+    "progression": [
+      "Represent vertices and edges with an adjacency list",
+      "Build an undirected graph from an edge list",
+      "Trace BFS with a queue and mark vertices when enqueued",
+      "Trace iterative DFS with a stack",
+      "Detect a cycle in an undirected graph and visit every component"
+    ],
+    "essentials": [
+      "For an undirected edge (u, v), insert both v in adj[u] and u in adj[v].",
+      "Mark a vertex visited when enqueuing it in BFS so it enters the queue once.",
+      "In undirected cycle detection, ignore only the edge back to the current vertex's parent.",
+      "Run traversal from every unvisited vertex when the graph may be disconnected.",
+      "With adjacency lists, BFS and DFS take O(V + E) time and O(V) auxiliary space."
+    ],
+    "outcomes": "Construct a graph, select a representation by density and operations, trace BFS/DFS, and explain the role of visited and parent state.",
+    "related": [
+      94,
+      102
+    ]
   }
 ]
