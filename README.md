@@ -4,7 +4,7 @@
 
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-007396?style=flat)
 
-A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-PRO12), organized around the patterns used in technical interviews. Start with arrays and strings, build the mathematical and algorithmic foundations, then progress through recursion, linked structures, heaps, binary trees, and BSTs.
+A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-PRO12), organized around the patterns used in technical interviews. Start with arrays and strings, build the mathematical and algorithmic foundations, then progress through recursion, linked structures, heaps, trees, BSTs, and graph traversal.
 
 ## Contents
 
@@ -35,11 +35,12 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 | 14 | [Heaps and Priority Queues](00-DSA-Roadmap/14-Heaps-and-Priority-Queues) | 7 | 1 | 8 |
 | 15 | [Binary Trees](00-DSA-Roadmap/15-Binary-Trees) | 10 | 0 | 10 |
 | 16 | [Binary Search Trees](00-DSA-Roadmap/16-Binary-Search-Trees) | 15 | 0 | 15 |
-| | **Total** | **161** | **40** | **208** |
+| 17 | [Graphs](00-DSA-Roadmap/17-Graphs) | 0 | 3 | 3 |
+| | **Total** | **161** | **43** | **211** |
 
 Each LeetCode ID has one canonical folder. Java-file totals also include the retained variants; fundamentals are counted separately. Topic READMEs link both official problem statements and the actual Java implementations.
 
-**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, and BST ordering.
+**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, adjacency lists, and undirected cycle detection.
 
 ## How to Study
 
@@ -48,8 +49,9 @@ Each LeetCode ID has one canonical folder. Java-file totals also include the ret
 3. **Recursive reasoning — 09–10:** trace base cases and call trees; practice choosing, exploring, undoing, and pruning.
 4. **Structures and decisions — 11–14:** draw pointer changes, model LIFO/FIFO operations, justify greedy choices, and manage heap frontiers.
 5. **Trees — 15–16:** build DFS/BFS intuition, then use BST bounds, inorder order, deletion, and construction.
+6. **Graphs — 17:** model vertices and edges, choose an adjacency list, and trace BFS, DFS, and cycle detection.
 
-For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Graphs, tries, and advanced dynamic programming are outside this roadmap’s current scope.
+For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Tries and advanced dynamic programming are outside this roadmap’s current scope.
 
 ## Navigate the Repository
 
