@@ -49,6 +49,16 @@ def build():
             for source in sorted((ROOT/p['directory']).rglob('*.java')):
                 if source != ROOT/p['solution']:
                     variants.append((p,source))
+        if topic['directory'] == '17-Graphs':
+            text += '\n## Java Examples\\n\\n| File | Focus |\\n|---|---|\\n'
+            for filename, focus in [
+                ('GraphAdjacencyList.java', 'Undirected adjacency-list construction'),
+                ('GraphBFS.java', 'Queue-based breadth-first traversal'),
+                ('GraphTraversal.java', 'Iterative DFS and undirected cycle detection'),
+            ]:
+                source = folder / filename
+                if source.is_file():
+                    text += f'| [{filename}]({link(source,folder)}) | {focus} |\\n'
         if variants:
             text += '\n## Preserved Local Variants\n\nThese are original alternatives or runnable demos of an indexed problem. They count as source files, not additional problems.\n\n| LeetCode | Original implementation |\n|---:|---|\n'
             for p,source in variants:
@@ -79,7 +89,7 @@ def build():
 
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-007396?style=flat)
 
-A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-PRO12), organized around the patterns used in technical interviews. Start with arrays and strings, build the mathematical and algorithmic foundations, then progress through recursion, linked structures, heaps, binary trees, and BSTs.
+A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-PRO12), organized around the patterns used in technical interviews. Start with arrays and strings, build the mathematical and algorithmic foundations, then progress through recursion, linked structures, heaps, trees, BSTs, and graph traversal.
 
 ## Contents
 
@@ -95,7 +105,7 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 '''+table(ROOT)+'''
 Each LeetCode ID has one canonical folder. Java-file totals also include the retained variants; fundamentals are counted separately. Topic READMEs link both official problem statements and the actual Java implementations.
 
-**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, and BST ordering.
+**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, and adjacency-list graph traversal.
 
 ## How to Study
 
@@ -104,8 +114,9 @@ Each LeetCode ID has one canonical folder. Java-file totals also include the ret
 3. **Recursive reasoning — 09–10:** trace base cases and call trees; practice choosing, exploring, undoing, and pruning.
 4. **Structures and decisions — 11–14:** draw pointer changes, model LIFO/FIFO operations, justify greedy choices, and manage heap frontiers.
 5. **Trees — 15–16:** build DFS/BFS intuition, then use BST bounds, inorder order, deletion, and construction.
+6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS, DFS, and undirected cycle detection.
 
-For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Graphs, tries, and advanced dynamic programming are outside this roadmap’s current scope.
+For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Tries and advanced dynamic programming are outside this roadmap’s current scope.
 
 ## Navigate the Repository
 
@@ -176,11 +187,11 @@ Follow the chapters in order, using each topic’s linked problem index, fundame
 
 Official problem folders have a four-digit ID and the official title. Fundamentals have descriptive names under `Fundamentals/`. One canonical home per LeetCode ID keeps counts honest; other topics link to it.
 
-The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, and Sudoku provides constrained grid search without introducing a Graphs chapter.
+The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal and cycle detection.
 
 Standalone examples may use local node definitions or descriptive method names. Their algorithms can match a problem without being paste-ready submissions. The string-copy, character-return, and singly-linked flattening exercises are explicitly fundamentals because their contracts differ from the previously assigned LeetCode IDs.
 
-This roadmap stops at Binary Search Trees. [Validation details](../docs/VALIDATION.md) distinguish compilation, runnable demos, regression suites, and online acceptance.
+This roadmap introduces graph fundamentals after Binary Search Trees. [Validation details](../docs/VALIDATION.md) distinguish compilation, runnable demos, regression suites, and online acceptance.
 '''
     return output
 
