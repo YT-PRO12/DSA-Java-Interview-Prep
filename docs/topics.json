@@ -493,9 +493,6 @@
       "With adjacency lists, BFS and DFS take O(V + E) time and O(V) auxiliary space."
     ],
     "outcomes": "Construct a graph, select a representation by density and operations, trace BFS/DFS, and explain the role of visited and parent state.",
-    "related": [
-      94,
-      102
-    ]
+    "related": []
   }
 ]
