@@ -52,3 +52,8 @@ The original stateful Diameter, Mode, and Minimum Difference tree solutions reta
 Official ID/title/difficulty data was checked against the public LeetCode catalog. Existing standalone adaptations can need platform signature changes. No code was submitted to LeetCode and no acceptance status was inferred.
 
 The optional preservation check compares against this audit’s historical fingerprints. A later intentional code fix may change those fingerprints; keep the manifest as evidence and explain the change in that later PR.
+
+
+## 24 December 2026 addendum — Graph fundamentals
+
+The roadmap now includes a seventeenth, fundamentals-only Graphs chapter after BSTs. It adds three Java examples for undirected adjacency-list construction, BFS, iterative DFS, and undirected cycle detection. These are learning examples, not additional LeetCode problems. The historical 16-topic / 40-fundamental audit above remains an accurate record of the 9 October 2026 baseline; the new chapter is validated by the current repository checks.
