@@ -35,12 +35,12 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 | 14 | [Heaps and Priority Queues](00-DSA-Roadmap/14-Heaps-and-Priority-Queues) | 7 | 1 | 8 |
 | 15 | [Binary Trees](00-DSA-Roadmap/15-Binary-Trees) | 10 | 0 | 10 |
 | 16 | [Binary Search Trees](00-DSA-Roadmap/16-Binary-Search-Trees) | 15 | 0 | 15 |
-| 17 | [Graphs](00-DSA-Roadmap/17-Graphs) | 0 | 3 | 3 |
-| | **Total** | **161** | **43** | **211** |
+| 17 | [Graphs](00-DSA-Roadmap/17-Graphs) | 0 | 0 | 3 |
+| | **Total** | **161** | **40** | **211** |
 
 Each LeetCode ID has one canonical folder. Java-file totals also include the retained variants; fundamentals are counted separately. Topic READMEs link both official problem statements and the actual Java implementations.
 
-**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, adjacency lists, and undirected cycle detection.
+**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, and adjacency-list graph traversal.
 
 ## How to Study
 
@@ -49,7 +49,7 @@ Each LeetCode ID has one canonical folder. Java-file totals also include the ret
 3. **Recursive reasoning — 09–10:** trace base cases and call trees; practice choosing, exploring, undoing, and pruning.
 4. **Structures and decisions — 11–14:** draw pointer changes, model LIFO/FIFO operations, justify greedy choices, and manage heap frontiers.
 5. **Trees — 15–16:** build DFS/BFS intuition, then use BST bounds, inorder order, deletion, and construction.
-6. **Graphs — 17:** model vertices and edges, choose an adjacency list, and trace BFS, DFS, and cycle detection.
+6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS, DFS, and undirected cycle detection.
 
 For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Tries and advanced dynamic programming are outside this roadmap’s current scope.
 
@@ -86,7 +86,7 @@ python scripts/verify_java.py
 
 ## Progress and Verification
 
-The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. No new online acceptance was claimed or verified.
+The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. The Graphs chapter adds three Java learning examples without adding LeetCode IDs or changing the fundamentals count. No new online acceptance was claimed or verified.
 
 - [Verification evidence and limitations](docs/VALIDATION.md)
 - [Preservation and reclassification audit](docs/RESTRUCTURING.md)
