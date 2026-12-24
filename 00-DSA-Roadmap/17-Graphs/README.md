@@ -2,95 +2,60 @@
 
 [Roadmap](../README.md) · [Repository guide](../../README.md)
 
-A graph models relationships. It consists of a set of vertices (V) and a set
-of edges (E): (G=(V,E)). Vertices are the entities; edges describe which
-entities are connected.
+Model relationships as vertices and edges, then traverse connected vertices with adjacency lists, queues, and stacks.
 
-## 1. Vocabulary
+## Concepts Covered
 
-- **Undirected graph:** an edge between (u) and (v) can be traversed both ways.
-- **Directed graph:** an edge (u \to v) has a direction.
-- **Weighted graph:** every edge has an associated cost or weight.
-- **Degree:** the number of incident edges; directed graphs distinguish
-  in-degree and out-degree.
-- **Path:** a sequence of connected vertices.
-- **Cycle:** a path that returns to its starting vertex without repeating
-  internal vertices.
+- Vertices, edges, paths, cycles, and connected components
+- Directed, undirected, and weighted graph vocabulary
+- Adjacency matrix, adjacency list, and edge list
+- Breadth-first search and depth-first search
+- Visited state, parent tracking, and disconnected graphs
 
-This chapter uses simple, unweighted, undirected graphs unless a method says
-otherwise.
+## Problem Index
 
-## 2. Adjacency-list representation
+This chapter teaches graph fundamentals through the runnable Java examples below; it does not assign LeetCode problem IDs.
 
-An adjacency list stores the neighbors of each vertex. For example:
+## Representation and Traversal
 
-```text
-0 -- 1
-|    |
-2 -- 3
+A graph is G = (V, E): vertices are entities and edges describe relationships. An undirected edge (u, v) is stored in both adjacency lists; a directed edge is stored only from its source. A weighted graph additionally stores a cost for each edge.
 
-0: [1, 2]
-1: [0, 3]
-2: [0, 3]
-3: [1, 2]
-```
+| Representation | Space | Edge lookup | Typical use |
+|---|---:|---:|---|
+| Adjacency matrix | O(V²) | O(1) | Dense graphs and frequent edge checks |
+| Adjacency list | O(V + E) | O(degree(v)) | Sparse graphs and neighbor traversal |
+| Edge list | O(E) | O(E) | Storing or sorting all edges |
 
-For an undirected edge ((u,v)), insert (v) in (u)'s list and (u) in
-(v)'s list. With an adjacency list, storage is (O(V+E)), and iterating
-through all neighbors across the graph takes (O(V+E)).
+**BFS** uses a queue to visit vertices level by level. Mark vertices when enqueued so each enters the queue once. **DFS** uses a stack (or recursion) to explore one path before backtracking. With adjacency lists, both take O(V + E) time and O(V) auxiliary space. For disconnected graphs, start a new traversal at every unvisited vertex.
 
-| Representation | Space | Check if edge exists |
-| --- | ---: | ---: |
-| Adjacency matrix | (O(V^2)) | (O(1)) |
-| Adjacency list | (O(V+E)) | (O(\deg(v))) |
-| Edge list | (O(E)) | (O(E)) |
+## Java Examples
 
-Use an adjacency list for sparse graphs and when algorithms repeatedly visit
-neighbors.
+| File | Focus |
+|---|---|
+| [GraphAdjacencyList.java](GraphAdjacencyList.java) | Undirected adjacency-list construction |
+| [GraphBFS.java](GraphBFS.java) | Queue-based breadth-first traversal |
+| [GraphTraversal.java](GraphTraversal.java) | Iterative DFS and undirected cycle detection |
 
-## 3. Traversal
+## Learning Progression
 
-**Breadth-first search (BFS)** explores a graph level by level with a queue.
-Mark a vertex as visited when it is enqueued—not when it is removed—so the
-same vertex cannot enter the queue several times. BFS finds shortest paths in
-an unweighted graph when storing parent/distance information.
+1. Represent vertices and edges with an adjacency list
+2. Build an undirected graph from an edge list
+3. Trace BFS with a queue and mark vertices when enqueued
+4. Trace iterative DFS with a stack
+5. Detect a cycle in an undirected graph and visit every component
 
-**Depth-first search (DFS)** follows one path as far as possible before
-backtracking. It can be implemented with recursion or an explicit stack.
-DFS is useful for reachability, connected components, and cycle-related tasks.
+## Interview Essentials
 
-Both traversals take (O(V+E)) time with an adjacency list and (O(V))
-auxiliary space.
+- For an undirected edge (u, v), insert both v in adj[u] and u in adj[v].
+- Mark a vertex visited when enqueuing it in BFS so it enters the queue once.
+- In undirected cycle detection, ignore only the edge back to the current vertex's parent.
+- Run traversal from every unvisited vertex when the graph may be disconnected.
+- With adjacency lists, BFS and DFS take O(V + E) time and O(V) auxiliary space.
 
-## 4. Java examples
+## Learning Outcomes
 
-- [GraphAdjacencyList.java](GraphAdjacencyList.java) — build an undirected graph.
-- [GraphBFS.java](GraphBFS.java) — visit vertices level by level.
-- [GraphTraversal.java](GraphTraversal.java) — iterative DFS and undirected
-  cycle detection.
+Construct a graph, select a representation by density and operations, trace BFS/DFS, and explain the role of visited and parent state.
 
-Compile one example at a time from this directory:
+## Related Practice
 
-```bash
-javac GraphAdjacencyList.java
-java GraphAdjacencyList
-
-javac GraphBFS.java
-java GraphBFS
-
-javac GraphTraversal.java
-java GraphTraversal
-```
-
-## 5. Interview checklist
-
-1. Confirm whether vertices are numbered from (0) or (1).
-2. Confirm whether the graph is directed, weighted, connected, or may contain
-   duplicate edges or self-loops.
-3. Build the adjacency list without confusing vertex count with edge count.
-4. Use a visited array/set to prevent revisiting vertices.
-5. For disconnected graphs, start a traversal from every unvisited vertex.
-6. State the (O(V+E)) time and (O(V)) auxiliary space bounds.
-
-Weighted shortest paths, topological sorting, disjoint-set union, and advanced
-graph algorithms are follow-up topics after these fundamentals.
+Counts reflect files in this repository, not verified LeetCode acceptances. See the [validation report](../../docs/VALIDATION.md) for the verification scope.
