@@ -33,7 +33,10 @@ def build():
             for i,p in enumerate(own,1):
                 text += f"| {i} | {p['id']} | [{p['title']}](https://leetcode.com/problems/{p['slug']}/) | {p['difficulty']} | {p['pattern']} | [Java]({link(ROOT/p['solution'],folder)}) |\n"
         else:
-            text += 'This section teaches general patterns through the runnable fundamentals below; related official problems are linked at the end.\n'
+            if topic['directory'] == '17-Graphs':
+                text += 'This chapter teaches graph fundamentals through the runnable Java examples below; it does not assign LeetCode problem IDs.\\n'
+            else:
+                text += 'This section teaches general patterns through the runnable fundamentals below; related official problems are linked at the end.\\n'
         if fundamentals:
             text += '\n## Fundamentals\n\n| Exercise | Focus | Implementation |\n|---|---|---|\n'
             for source in fundamentals:
@@ -50,7 +53,11 @@ def build():
                 if source != ROOT/p['solution']:
                     variants.append((p,source))
         if topic['directory'] == '17-Graphs':
-            text += '\n## Java Examples\\n\\n| File | Focus |\\n|---|---|\\n'
+            text += '\n## Representation and Traversal\n\n'
+            text += 'A graph is G = (V, E): vertices are entities and edges describe relationships. An undirected edge (u, v) is stored in both adjacency lists; a directed edge is stored only from its source. A weighted graph additionally stores a cost for each edge.\n\n'
+            text += '| Representation | Space | Edge lookup | Typical use |\n|---|---:|---:|---|\n| Adjacency matrix | O(V²) | O(1) | Dense graphs and frequent edge checks |\n| Adjacency list | O(V + E) | O(degree(v)) | Sparse graphs and neighbor traversal |\n| Edge list | O(E) | O(E) | Storing or sorting all edges |\n\n'
+            text += '**BFS** uses a queue to visit vertices level by level. Mark vertices when enqueued so each enters the queue once. **DFS** uses a stack (or recursion) to explore one path before backtracking. With adjacency lists, both take O(V + E) time and O(V) auxiliary space. For disconnected graphs, start a new traversal at every unvisited vertex.\n'
+            text += '\n## Java Examples\n\n| File | Focus |\n|---|---|\n'
             for filename, focus in [
                 ('GraphAdjacencyList.java', 'Undirected adjacency-list construction'),
                 ('GraphBFS.java', 'Queue-based breadth-first traversal'),
@@ -58,7 +65,7 @@ def build():
             ]:
                 source = folder / filename
                 if source.is_file():
-                    text += f'| [{filename}]({link(source,folder)}) | {focus} |\\n'
+                    text += f'| [{filename}]({link(source,folder)}) | {focus} |\n'
         if variants:
             text += '\n## Preserved Local Variants\n\nThese are original alternatives or runnable demos of an indexed problem. They count as source files, not additional problems.\n\n| LeetCode | Original implementation |\n|---:|---|\n'
             for p,source in variants:
@@ -151,7 +158,7 @@ python scripts/verify_java.py
 
 ## Progress and Verification
 
-The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. No new online acceptance was claimed or verified.
+The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. The Graphs chapter adds three Java learning examples without adding LeetCode IDs or changing the fundamentals count. No new online acceptance was claimed or verified.
 
 - [Verification evidence and limitations](docs/VALIDATION.md)
 - [Preservation and reclassification audit](docs/RESTRUCTURING.md)
@@ -170,7 +177,7 @@ Original commits and timestamps remain in history. New changes use their actual 
 
 [Repository guide](../README.md) · [Contribution guide](../CONTRIBUTING.md)
 
-Follow the chapters in order, using each topic’s linked problem index, fundamentals, interview essentials, and learning outcomes. Recursion precedes backtracking and trees; binary trees and BSTs remain separate chapters.
+Follow the chapters in order, using each topic’s linked problem index, fundamentals, interview essentials, and learning outcomes. Recursion precedes backtracking and trees; graph fundamentals follow the BST chapter.
 
 ## Topic Index
 
@@ -211,7 +218,7 @@ def main():
     if stale:
         print('Stale generated navigation:', ', '.join(stale))
         raise SystemExit(1)
-    print('Navigation verified.' if args.check else 'Generated 18 navigation READMEs.')
+    print('Navigation verified.' if args.check else 'Generated 19 navigation READMEs.')
 
 
 if __name__=='__main__':
