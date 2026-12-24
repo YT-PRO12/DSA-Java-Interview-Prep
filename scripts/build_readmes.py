@@ -34,9 +34,9 @@ def build():
                 text += f"| {i} | {p['id']} | [{p['title']}](https://leetcode.com/problems/{p['slug']}/) | {p['difficulty']} | {p['pattern']} | [Java]({link(ROOT/p['solution'],folder)}) |\n"
         else:
             if topic['directory'] == '17-Graphs':
-                text += 'This chapter teaches graph fundamentals through the runnable Java examples below; it does not assign LeetCode problem IDs.\\n'
+                text += 'This chapter teaches graph fundamentals through the runnable Java examples below; it does not assign LeetCode problem IDs.\n'
             else:
-                text += 'This section teaches general patterns through the runnable fundamentals below; related official problems are linked at the end.\\n'
+                text += 'This section teaches general patterns through the runnable fundamentals below; related official problems are linked at the end.\n'
         if fundamentals:
             text += '\n## Fundamentals\n\n| Exercise | Focus | Implementation |\n|---|---|---|\n'
             for source in fundamentals:
