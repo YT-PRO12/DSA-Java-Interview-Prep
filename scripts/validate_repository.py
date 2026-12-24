@@ -41,7 +41,7 @@ def main():
     roadmap = ROOT / '00-DSA-Roadmap'
     topics = json.loads((ROOT / 'docs/topics.json').read_text(encoding='utf-8'))
     expected = [t['directory'] for t in topics]
-    require(len(expected) == 16, 'Expected 16 chapters through BST.')
+    require(len(expected) == 17, 'Expected 17 chapters through graph fundamentals.')
     require(sorted(p.name for p in roadmap.iterdir() if p.is_dir()) == expected, 'Unexpected topic folders.')
     catalog = json.loads((ROOT / 'docs/catalog.json').read_text())['problems']
     ids = [p['id'] for p in catalog]
