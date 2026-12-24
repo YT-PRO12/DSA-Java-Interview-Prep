@@ -81,7 +81,9 @@ def build():
         for number in topic['related']:
             p=by_id[number]
             text+=f"- [{number}. {p['title']}]({link(ROOT/p['directory'],folder)})\n"
-        text+='\nCounts reflect files in this repository, not verified LeetCode acceptances. See the [validation report](../../docs/VALIDATION.md) for the verification scope.\n'
+        if topic['related']:
+            text+='\n'
+        text+='Counts reflect files in this repository, not verified LeetCode acceptances. See the [validation report](../../docs/VALIDATION.md) for the verification scope.\n'
         output[folder/'README.md']=text
     total_lc=sum(x[1] for x in counts);total_fund=sum(x[2] for x in counts);total_java=sum(x[3] for x in counts)
     def table(start):
