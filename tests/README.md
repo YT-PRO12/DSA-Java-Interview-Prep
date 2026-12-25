@@ -72,3 +72,19 @@ The latest date-stamped batch adds seven standalone Java solutions and registere
 - Longest Common Subsequence: matching, disjoint, repeated-character, and empty-string inputs.
 
 Open the [December 5 practice index](../practice/2026-12-05/README.md) for the algorithm invariants and complexity analysis. Use `python scripts/verify_java.py --new-only` to run the registered practice cases.
+
+
+## Graph fundamentals regression coverage — 25 December 2026
+
+The Graphs chapter is registered in the same isolated compile-and-run harness as
+other Java examples:
+
+- Adjacency list: symmetric undirected edges, insertion order, immutable
+  neighbor views, invalid vertices, and non-mutating failed insertion.
+- BFS: level order, duplicate neighbor entries, disconnected components,
+  invalid start vertices, and malformed adjacency entries.
+- DFS and cycle detection: deterministic iterative order, acyclic graphs,
+  cycles in later components, self-loops, and malformed inputs.
+
+Run `python scripts/verify_java.py --new-only` to execute all registered
+regression harnesses, including these three graph tests.
