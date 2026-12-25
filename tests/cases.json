@@ -754,5 +754,17 @@
   {
     "source": "00-DSA-Roadmap/01-Arrays/Fundamentals/Linear-Search/LinearSearch.java",
     "test": "tests/cases/189-Linear-Search.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/17-Graphs/GraphAdjacencyList.java",
+    "test": "tests/cases/128-Graphs-AdjacencyList.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/17-Graphs/GraphBFS.java",
+    "test": "tests/cases/129-Graphs-BFS.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/17-Graphs/GraphTraversal.java",
+    "test": "tests/cases/130-Graphs-DFS-Cycle.java"
   }
 ]
