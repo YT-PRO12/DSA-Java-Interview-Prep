@@ -1612,6 +1612,16 @@
       "directory": "00-DSA-Roadmap/07-Sliding-Window/1423-Maximum-Points-You-Can-Obtain-from-Cards",
       "solution": "00-DSA-Roadmap/07-Sliding-Window/1423-Maximum-Points-You-Can-Obtain-from-Cards/Solution.java",
       "provenance": "added"
+    },
+    {
+      "id": 210,
+      "title": "Course Schedule II",
+      "slug": "course-schedule-ii",
+      "difficulty": "Medium",
+      "directory": "00-DSA-Roadmap/17-Graphs/0210-Course-Schedule-II",
+      "solution": "00-DSA-Roadmap/17-Graphs/0210-Course-Schedule-II/Solution.java",
+      "pattern": "Directed graph / Topological sorting (Kahn's algorithm)",
+      "provenance": "newly-prepared"
     }
   ]
 }
