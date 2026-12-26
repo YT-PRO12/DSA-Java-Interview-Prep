@@ -34,15 +34,15 @@ A graph is G = (V, E): vertices are entities and edges describe relationships. A
 |---|---|
 | [GraphAdjacencyList.java](GraphAdjacencyList.java) | Undirected adjacency-list construction |
 | [GraphBFS.java](GraphBFS.java) | Queue-based breadth-first traversal |
-| [GraphTraversal.java](GraphTraversal.java) | Iterative DFS and undirected cycle detection |
+| [GraphTraversal.java](GraphTraversal.java) | Iterative DFS and undirected cycle detection |\n| [0210-Course-Schedule-II](0210-Course-Schedule-II/README.md) | Directed topological sorting with Kahn's algorithm |
 
-## Learning Progression
+## Directed graphs and topological order\n\nA prerequisite relation is a directed edge from the required course to the course that depends on it. A topological ordering exists only for a directed acyclic graph (DAG). Kahn's algorithm repeatedly emits zero-indegree vertices; if fewer than V vertices are emitted, at least one directed cycle remains. The [Course Schedule II example](0210-Course-Schedule-II/README.md) implements this in O(V + E) time.\n\n## Learning Progression
 
 1. Represent vertices and edges with an adjacency list
 2. Build an undirected graph from an edge list
 3. Trace BFS with a queue and mark vertices when enqueued
 4. Trace iterative DFS with a stack
-5. Detect a cycle in an undirected graph and visit every component
+5. Detect a cycle in an undirected graph and visit every component\n6. Build a directed graph and compute a topological order with indegrees
 
 ## Interview Essentials
 
