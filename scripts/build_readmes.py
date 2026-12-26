@@ -57,7 +57,7 @@ def build():
             text += 'A graph is G = (V, E): vertices are entities and edges describe relationships. An undirected edge (u, v) is stored in both adjacency lists; a directed edge is stored only from its source. A weighted graph additionally stores a cost for each edge.\n\n'
             text += '| Representation | Space | Edge lookup | Typical use |\n|---|---:|---:|---|\n| Adjacency matrix | O(V²) | O(1) | Dense graphs and frequent edge checks |\n| Adjacency list | O(V + E) | O(degree(v)) | Sparse graphs and neighbor traversal |\n| Edge list | O(E) | O(E) | Storing or sorting all edges |\n\n'
             text += '**BFS** uses a queue to visit vertices level by level. Mark vertices when enqueued so each enters the queue once. **DFS** uses a stack (or recursion) to explore one path before backtracking. With adjacency lists, both take O(V + E) time and O(V) auxiliary space. For disconnected graphs, start a new traversal at every unvisited vertex.\n'
-            text += "\\n**Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn's algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.\\n"
+            text += "\n**Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn\'s algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.\n"
             text += '\n## Java Examples\n\n| File | Focus |\n|---|---|\n'
             for filename, focus in [
                 ('GraphAdjacencyList.java', 'Undirected adjacency-list construction'),
