@@ -57,6 +57,7 @@ def build():
             text += 'A graph is G = (V, E): vertices are entities and edges describe relationships. An undirected edge (u, v) is stored in both adjacency lists; a directed edge is stored only from its source. A weighted graph additionally stores a cost for each edge.\n\n'
             text += '| Representation | Space | Edge lookup | Typical use |\n|---|---:|---:|---|\n| Adjacency matrix | O(V²) | O(1) | Dense graphs and frequent edge checks |\n| Adjacency list | O(V + E) | O(degree(v)) | Sparse graphs and neighbor traversal |\n| Edge list | O(E) | O(E) | Storing or sorting all edges |\n\n'
             text += '**BFS** uses a queue to visit vertices level by level. Mark vertices when enqueued so each enters the queue once. **DFS** uses a stack (or recursion) to explore one path before backtracking. With adjacency lists, both take O(V + E) time and O(V) auxiliary space. For disconnected graphs, start a new traversal at every unvisited vertex.\n'
+            text += '\\n**Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn\\'s algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.\n'
             text += '\n## Java Examples\n\n| File | Focus |\n|---|---|\n'
             for filename, focus in [
                 ('GraphAdjacencyList.java', 'Undirected adjacency-list construction'),
@@ -123,7 +124,7 @@ Each LeetCode ID has one canonical folder. Java-file totals also include the ret
 3. **Recursive reasoning — 09–10:** trace base cases and call trees; practice choosing, exploring, undoing, and pruning.
 4. **Structures and decisions — 11–14:** draw pointer changes, model LIFO/FIFO operations, justify greedy choices, and manage heap frontiers.
 5. **Trees — 15–16:** build DFS/BFS intuition, then use BST bounds, inorder order, deletion, and construction.
-6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS, DFS, and undirected cycle detection.
+6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS, DFS, undirected cycle detection, and directed topological sorting.
 
 For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Tries and advanced dynamic programming are outside this roadmap’s current scope.
 
@@ -196,7 +197,7 @@ Follow the chapters in order, using each topic’s linked problem index, fundame
 
 Official problem folders have a four-digit ID and the official title. Fundamentals have descriptive names under `Fundamentals/`. One canonical home per LeetCode ID keeps counts honest; other topics link to it.
 
-The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal and cycle detection.
+The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal, cycle detection, and topological sorting.
 
 Standalone examples may use local node definitions or descriptive method names. Their algorithms can match a problem without being paste-ready submissions. The string-copy, character-return, and singly-linked flattening exercises are explicitly fundamentals because their contracts differ from the previously assigned LeetCode IDs.
 
