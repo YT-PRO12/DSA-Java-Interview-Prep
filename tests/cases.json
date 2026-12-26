@@ -766,5 +766,9 @@
   {
     "source": "00-DSA-Roadmap/17-Graphs/GraphTraversal.java",
     "test": "tests/cases/130-Graphs-DFS-Cycle.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/17-Graphs/0210-Course-Schedule-II/Solution.java",
+    "test": "tests/cases/131-0210-Course-Schedule-II.java"
   }
 ]
