@@ -14,7 +14,7 @@ Model relationships as vertices and edges, then traverse connected vertices with
 
 ## Problem Index
 
-This chapter teaches graph fundamentals through the runnable Java examples below; it does not assign LeetCode problem IDs.
+This chapter teaches graph fundamentals through the runnable Java examples below; The chapter includes focused LeetCode examples alongside the core graph fundamentals.
 
 ## Representation and Traversal
 
