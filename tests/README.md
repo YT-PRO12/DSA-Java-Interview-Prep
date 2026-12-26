@@ -88,3 +88,11 @@ other Java examples:
 
 Run `python scripts/verify_java.py --new-only` to execute all registered
 regression harnesses, including these three graph tests.
+
+
+## Directed graph regression coverage — 26 December 2026
+
+Course Schedule II now has an isolated compile-and-run harness covering
+dependency chains, branching DAGs, duplicate edges, directed cycles,
+self-dependencies, zero courses, and malformed prerequisite inputs. The harness
+checks ordering constraints instead of relying on one arbitrary valid order.
