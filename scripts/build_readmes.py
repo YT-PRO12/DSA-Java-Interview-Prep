@@ -57,7 +57,7 @@ def build():
             text += 'A graph is G = (V, E): vertices are entities and edges describe relationships. An undirected edge (u, v) is stored in both adjacency lists; a directed edge is stored only from its source. A weighted graph additionally stores a cost for each edge.\n\n'
             text += '| Representation | Space | Edge lookup | Typical use |\n|---|---:|---:|---|\n| Adjacency matrix | O(V²) | O(1) | Dense graphs and frequent edge checks |\n| Adjacency list | O(V + E) | O(degree(v)) | Sparse graphs and neighbor traversal |\n| Edge list | O(E) | O(E) | Storing or sorting all edges |\n\n'
             text += '**BFS** uses a queue to visit vertices level by level. Mark vertices when enqueued so each enters the queue once. **DFS** uses a stack (or recursion) to explore one path before backtracking. With adjacency lists, both take O(V + E) time and O(V) auxiliary space. For disconnected graphs, start a new traversal at every unvisited vertex.\n'
-            text += '\\n**Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn\\'s algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.\n'
+            text += "\\n**Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn's algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.\\n"
             text += '\n## Java Examples\n\n| File | Focus |\n|---|---|\n'
             for filename, focus in [
                 ('GraphAdjacencyList.java', 'Undirected adjacency-list construction'),
@@ -115,7 +115,7 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 '''+table(ROOT)+'''
 Each LeetCode ID has one canonical folder. Java-file totals also include the retained variants; fundamentals are counted separately. Topic READMEs link both official problem statements and the actual Java implementations.
 
-**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, and adjacency-list graph traversal.
+**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, adjacency-list traversal, and topological sorting.
 
 ## How to Study
 
@@ -161,7 +161,7 @@ python scripts/verify_java.py
 
 ## Progress and Verification
 
-The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. The Graphs chapter adds three Java learning examples without adding LeetCode IDs or changing the fundamentals count. No new online acceptance was claimed or verified.
+The tables measure repository coverage, **not accepted submissions or personal mastery**. The restructuring preserved all 151 original Java files and added 43 prepared implementations: 30 official LeetCode problems and 13 fundamentals. The Graphs chapter now includes one canonical LeetCode problem and three Java learning examples; the fundamentals count is unchanged. No new online acceptance was claimed or verified.
 
 - [Verification evidence and limitations](docs/VALIDATION.md)
 - [Preservation and reclassification audit](docs/RESTRUCTURING.md)
