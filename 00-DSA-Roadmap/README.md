@@ -39,7 +39,7 @@ Follow the chapters in order, using each topic’s linked problem index, fundame
 
 Official problem folders have a four-digit ID and the official title. Fundamentals have descriptive names under `Fundamentals/`. One canonical home per LeetCode ID keeps counts honest; other topics link to it.
 
-The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal, cycle detection, and topological sorting.
+The sorting chapter introduces iterative algorithms first. Revisit recursive merge/quick sort after Recursion. Generate Parentheses bridges Recursion and Backtracking, Sudoku provides constrained grid search, and Graphs introduces adjacency-list traversal, directed and undirected cycle detection, and topological sorting.
 
 Standalone examples may use local node definitions or descriptive method names. Their algorithms can match a problem without being paste-ready submissions. The string-copy, character-return, and singly-linked flattening exercises are explicitly fundamentals because their contracts differ from the previously assigned LeetCode IDs.
 

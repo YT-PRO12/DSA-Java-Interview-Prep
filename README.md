@@ -40,7 +40,7 @@ A Java practice collection maintained by [Yatharth Goyal](https://github.com/YT-
 
 Each LeetCode ID has one canonical folder. Java-file totals also include the retained variants; fundamentals are counted separately. Topic READMEs link both official problem statements and the actual Java implementations.
 
-**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, adjacency-list traversal, and topological sorting.
+**Pattern coverage:** scans, frequency maps, prefix sums, two pointers, fixed and variable windows, binary search on answers, divide and conquer, backtracking, fast/slow pointers, monotonic stacks and deques, greedy scheduling, top K, DFS/BFS, BST ordering, adjacency-list traversal, directed/undirected cycle detection, and topological sorting.
 
 ## How to Study
 
@@ -49,7 +49,7 @@ Each LeetCode ID has one canonical folder. Java-file totals also include the ret
 3. **Recursive reasoning — 09–10:** trace base cases and call trees; practice choosing, exploring, undoing, and pruning.
 4. **Structures and decisions — 11–14:** draw pointer changes, model LIFO/FIFO operations, justify greedy choices, and manage heap frontiers.
 5. **Trees — 15–16:** build DFS/BFS intuition, then use BST bounds, inorder order, deletion, and construction.
-6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS, DFS, undirected cycle detection, and directed topological sorting.
+6. **Graphs — 17:** model vertices and edges, build adjacency lists, and trace BFS/DFS, directed and undirected cycle detection, and topological sorting.
 
 For each exercise: state the contract → derive an invariant → implement → dry-run an edge case → explain time and auxiliary space → solve again without looking. Tries and advanced dynamic programming are outside this roadmap’s current scope.
 

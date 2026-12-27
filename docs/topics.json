@@ -477,7 +477,8 @@
       "Adjacency matrix, adjacency list, and edge list",
       "Breadth-first search and depth-first search",
       "Visited state, parent tracking, and disconnected graphs",
-      "Topological ordering, directed acyclic graphs, and indegrees"
+      "Topological ordering, directed acyclic graphs, and indegrees",
+      "Directed-cycle detection with three-state DFS coloring"
     ],
     "progression": [
       "Represent vertices and edges with an adjacency list",
@@ -485,7 +486,8 @@
       "Trace BFS with a queue and mark vertices when enqueued",
       "Trace iterative DFS with a stack",
       "Detect a cycle in an undirected graph and visit every component",
-      "Order courses in a directed acyclic graph with Kahn's algorithm"
+      "Order courses in a directed acyclic graph with Kahn's algorithm",
+      "Detect directed cycles with active and completed DFS states"
     ],
     "essentials": [
       "For an undirected edge (u, v), insert both v in adj[u] and u in adj[v].",
@@ -493,9 +495,10 @@
       "In undirected cycle detection, ignore only the edge back to the current vertex's parent.",
       "Run traversal from every unvisited vertex when the graph may be disconnected.",
       "With adjacency lists, BFS and DFS take O(V + E) time and O(V) auxiliary space.",
-      "Topological sorting repeatedly emits zero-indegree vertices; residual vertices indicate a directed cycle."
+      "Topological sorting repeatedly emits zero-indegree vertices; residual vertices indicate a directed cycle.",
+      "In directed DFS, an edge to an active vertex proves a cycle; an edge to a completed vertex does not."
     ],
-    "outcomes": "Construct directed and undirected graphs, trace BFS/DFS, detect undirected cycles, and derive a topological order with Kahn's algorithm.",
+    "outcomes": "Construct directed and undirected graphs, trace BFS/DFS, detect cycles in both graph types, and derive topological orders for directed acyclic graphs.",
     "related": []
   }
 ]

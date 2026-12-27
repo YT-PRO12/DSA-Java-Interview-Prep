@@ -28,6 +28,44 @@ public class RegressionTest {
         check(GraphTraversal.hasUndirectedCycle(List.of(List.of(0))),
               "a self-loop is a cycle");
 
+        check(!GraphTraversal.hasDirectedCycle(List.of(
+            List.of(1, 2),
+            List.of(2),
+            List.of()
+        )), "a DAG cross edge to a completed vertex is not a cycle");
+
+        check(GraphTraversal.hasDirectedCycle(List.of(
+            List.of(1),
+            List.of(2),
+            List.of(0)
+        )), "a back edge to an active DFS vertex is a directed cycle");
+
+        check(GraphTraversal.hasDirectedCycle(List.of(
+            List.of(1), List.of(),
+            List.of(3), List.of(4), List.of(2)
+        )), "directed cycle detection must inspect later components");
+
+        check(GraphTraversal.hasDirectedCycle(List.of(List.of(0))),
+              "a directed self-loop is a cycle");
+        check(!GraphTraversal.hasDirectedCycle(List.of()),
+              "an empty directed graph is acyclic");
+
+        boolean invalidDirectedNeighbor = false;
+        try {
+            GraphTraversal.hasDirectedCycle(List.of(List.of(1)));
+        } catch (IllegalArgumentException expected) {
+            invalidDirectedNeighbor = true;
+        }
+        check(invalidDirectedNeighbor, "directed DFS must reject invalid neighbors");
+
+        boolean nullAdjacency = false;
+        try {
+            GraphTraversal.hasDirectedCycle(java.util.Arrays.asList((List<Integer>) null));
+        } catch (IllegalArgumentException expected) {
+            nullAdjacency = true;
+        }
+        check(nullAdjacency, "directed DFS must reject null adjacency lists");
+
         boolean invalidNeighbor = false;
         try {
             GraphTraversal.depthFirst(List.of(List.of(2)), 0);

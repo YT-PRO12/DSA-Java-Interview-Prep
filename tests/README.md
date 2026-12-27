@@ -96,3 +96,11 @@ Course Schedule II now has an isolated compile-and-run harness covering
 dependency chains, branching DAGs, duplicate edges, directed cycles,
 self-dependencies, zero courses, and malformed prerequisite inputs. The harness
 checks ordering constraints instead of relying on one arbitrary valid order.
+
+
+## Directed cycle-detection regression coverage — 27 December 2026
+
+The GraphTraversal harness now checks iterative three-state DFS on acyclic
+cross-edge graphs, back edges, disconnected cycles, self-loops, empty graphs,
+and malformed adjacency input. The color states distinguish an edge to an
+active ancestor (a cycle) from an edge to a vertex already fully processed.

@@ -76,6 +76,59 @@ public final class GraphTraversal {
         return false;
     }
 
+    /**
+     * Detects a directed cycle with iterative three-state DFS.
+     *
+     * State 0 is unvisited, state 1 is on the active DFS path, and state 2
+     * is fully processed. An edge to state 1 is a back edge and proves a cycle.
+     */
+    public static boolean hasDirectedCycle(List<List<Integer>> graph) {
+        if (graph == null) {
+            throw new IllegalArgumentException("Graph cannot be null");
+        }
+        for (List<Integer> neighbors : graph) {
+            if (neighbors == null) {
+                throw new IllegalArgumentException("Adjacency lists cannot be null");
+            }
+        }
+
+        byte[] state = new byte[graph.size()];
+        for (int start = 0; start < graph.size(); start++) {
+            if (state[start] != 0) {
+                continue;
+            }
+
+            Deque<int[]> stack = new ArrayDeque<>();
+            state[start] = 1;
+            stack.push(new int[]{start, 0});
+
+            while (!stack.isEmpty()) {
+                int[] frame = stack.peek();
+                int current = frame[0];
+                List<Integer> neighbors = graph.get(current);
+
+                if (frame[1] == neighbors.size()) {
+                    state[current] = 2;
+                    stack.pop();
+                    continue;
+                }
+
+                int neighbor = neighbors.get(frame[1]++);
+                validateNeighbor(graph, neighbor);
+
+                if (state[neighbor] == 1) {
+                    return true;
+                }
+                if (state[neighbor] == 0) {
+                    state[neighbor] = 1;
+                    stack.push(new int[]{neighbor, 0});
+                }
+            }
+        }
+
+        return false;
+    }
+
     private static void validateGraphAndStart(List<List<Integer>> graph, int start) {
         if (graph == null || start < 0 || start >= graph.size()) {
             throw new IllegalArgumentException("A valid graph and start vertex are required");

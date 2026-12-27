@@ -11,6 +11,7 @@ Model relationships as vertices and edges, then traverse connected vertices with
 - Adjacency matrix, adjacency list, and edge list
 - Breadth-first search and depth-first search
 - Visited state, parent tracking, and disconnected graphs
+- Directed-cycle detection with three-state DFS coloring
 - Topological ordering, directed acyclic graphs, and indegrees
 
 ## Problem Index
@@ -33,13 +34,15 @@ A graph is G = (V, E): vertices are entities and edges describe relationships. A
 
 **Topological sorting** orders a directed acyclic graph so every prerequisite appears before its dependent vertex. Kahn's algorithm repeatedly removes zero-indegree vertices; if fewer than V vertices are emitted, a directed cycle remains.
 
+**Directed cycle detection** uses three-state DFS coloring: unvisited, active, and complete. An edge to an active vertex proves a cycle; an edge to a completed vertex does not. The implementation is iterative to avoid recursion-depth limits.
+
 ## Java Examples
 
 | File | Focus |
 |---|---|
 | [GraphAdjacencyList.java](GraphAdjacencyList.java) | Undirected adjacency-list construction |
 | [GraphBFS.java](GraphBFS.java) | Queue-based breadth-first traversal |
-| [GraphTraversal.java](GraphTraversal.java) | Iterative DFS and undirected cycle detection |
+| [GraphTraversal.java](GraphTraversal.java) | Iterative DFS and directed/undirected cycle detection |
 
 ## Learning Progression
 
@@ -49,6 +52,7 @@ A graph is G = (V, E): vertices are entities and edges describe relationships. A
 4. Trace iterative DFS with a stack
 5. Detect a cycle in an undirected graph and visit every component
 6. Order courses in a directed acyclic graph with Kahn's algorithm
+7. Detect directed cycles with active and completed DFS states
 
 ## Interview Essentials
 
@@ -58,10 +62,11 @@ A graph is G = (V, E): vertices are entities and edges describe relationships. A
 - Run traversal from every unvisited vertex when the graph may be disconnected.
 - With adjacency lists, BFS and DFS take O(V + E) time and O(V) auxiliary space.
 - Topological sorting repeatedly emits zero-indegree vertices; residual vertices indicate a directed cycle.
+- In directed DFS, an edge to an active vertex proves a cycle; an edge to a completed vertex does not.
 
 ## Learning Outcomes
 
-Construct directed and undirected graphs, trace BFS/DFS, detect undirected cycles, and derive a topological order with Kahn's algorithm.
+Construct directed and undirected graphs, trace BFS/DFS, detect cycles in both graph types, and derive topological orders for directed acyclic graphs.
 
 ## Related Practice
 
