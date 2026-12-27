@@ -11,8 +11,8 @@ Model relationships as vertices and edges, then traverse connected vertices with
 - Adjacency matrix, adjacency list, and edge list
 - Breadth-first search and depth-first search
 - Visited state, parent tracking, and disconnected graphs
-- Directed-cycle detection with three-state DFS coloring
 - Topological ordering, directed acyclic graphs, and indegrees
+- Directed-cycle detection with three-state DFS coloring
 
 ## Problem Index
 
