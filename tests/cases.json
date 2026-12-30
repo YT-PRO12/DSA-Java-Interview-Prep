@@ -778,5 +778,9 @@
   {
     "source": "practice/2026-12-30/1971-Find-if-Path-Exists-in-Graph/Solution.java",
     "test": "tests/cases/sprint-2026-12-30-1971.java"
+  },
+  {
+    "source": "practice/2026-12-30/0547-Number-of-Provinces/Solution.java",
+    "test": "tests/cases/sprint-2026-12-30-0547.java"
   }
 ]
