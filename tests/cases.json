@@ -774,5 +774,9 @@
   {
     "source": "practice/2026-12-30/0310-Minimum-Height-Trees/Solution.java",
     "test": "tests/cases/sprint-2026-12-30-0310.java"
+  },
+  {
+    "source": "practice/2026-12-30/1971-Find-if-Path-Exists-in-Graph/Solution.java",
+    "test": "tests/cases/sprint-2026-12-30-1971.java"
   }
 ]
