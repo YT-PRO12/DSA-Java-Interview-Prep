@@ -790,5 +790,9 @@
   {
     "source": "practice/2026-12-30/0802-Find-Eventual-Safe-States/Solution.java",
     "test": "tests/cases/sprint-2026-12-30-0802.java"
+  },
+  {
+    "source": "practice/2026-12-30/0684-Redundant-Connection/Solution.java",
+    "test": "tests/cases/sprint-2026-12-30-0684.java"
   }
 ]
