@@ -770,5 +770,9 @@
   {
     "source": "00-DSA-Roadmap/17-Graphs/0210-Course-Schedule-II/Solution.java",
     "test": "tests/cases/131-0210-Course-Schedule-II.java"
+  },
+  {
+    "source": "practice/2026-12-30/0310-Minimum-Height-Trees/Solution.java",
+    "test": "tests/cases/sprint-2026-12-30-0310.java"
   }
 ]
