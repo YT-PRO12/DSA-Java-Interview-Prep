@@ -786,5 +786,9 @@
   {
     "source": "practice/2026-12-30/0785-Is-Graph-Bipartite/Solution.java",
     "test": "tests/cases/sprint-2026-12-30-0785.java"
+  },
+  {
+    "source": "practice/2026-12-30/0802-Find-Eventual-Safe-States/Solution.java",
+    "test": "tests/cases/sprint-2026-12-30-0802.java"
   }
 ]
