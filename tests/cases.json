@@ -794,5 +794,9 @@
   {
     "source": "practice/2026-12-30/0684-Redundant-Connection/Solution.java",
     "test": "tests/cases/sprint-2026-12-30-0684.java"
+  },
+  {
+    "source": "practice/2026-12-31/1334-Find-City-With-Smallest-Number-of-Neighbors-at-a-Threshold-Distance/Solution.java",
+    "test": "tests/cases/sprint-2026-12-31-1334.java"
   }
 ]
