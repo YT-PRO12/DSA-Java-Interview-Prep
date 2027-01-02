@@ -798,5 +798,13 @@
   {
     "source": "practice/2026-12-31/1334-Find-City-With-Smallest-Number-of-Neighbors-at-a-Threshold-Distance/Solution.java",
     "test": "tests/cases/sprint-2026-12-31-1334.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/06-Two-Pointers/0018-4Sum/FourSum.java",
+    "test": "tests/cases/132-0018-4Sum.java"
+  },
+  {
+    "source": "00-DSA-Roadmap/13-Greedy/0031-Next-Permutation/NextPermutation.java",
+    "test": "tests/cases/133-0031-Next-Permutation.java"
   }
 ]
